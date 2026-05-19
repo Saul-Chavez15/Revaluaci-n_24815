@@ -1,0 +1,12 @@
+C:\Users\win409\Desktop\Revaluacion_24815\Revaluacion_24815\Revaluacion_24815\bin\Debug\Revaluacion_24815.exe.config
+C:\Users\win409\Desktop\Revaluacion_24815\Revaluacion_24815\Revaluacion_24815\bin\Debug\Revaluacion_24815.exe
+C:\Users\win409\Desktop\Revaluacion_24815\Revaluacion_24815\Revaluacion_24815\bin\Debug\Revaluacion_24815.pdb
+C:\Users\win409\Desktop\Revaluacion_24815\Revaluacion_24815\Revaluacion_24815\bin\Debug\Revaluacion_24815.xml
+C:\Users\win409\Desktop\Revaluacion_24815\Revaluacion_24815\Revaluacion_24815\obj\Debug\Revaluacion_24815.vbprojAssemblyReference.cache
+C:\Users\win409\Desktop\Revaluacion_24815\Revaluacion_24815\Revaluacion_24815\obj\Debug\Revaluacion_24815.Form1.resources
+C:\Users\win409\Desktop\Revaluacion_24815\Revaluacion_24815\Revaluacion_24815\obj\Debug\Revaluacion_24815.Resources.resources
+C:\Users\win409\Desktop\Revaluacion_24815\Revaluacion_24815\Revaluacion_24815\obj\Debug\Revaluacion_24815.vbproj.GenerateResource.cache
+C:\Users\win409\Desktop\Revaluacion_24815\Revaluacion_24815\Revaluacion_24815\obj\Debug\Revaluacion_24815.vbproj.CoreCompileInputs.cache
+C:\Users\win409\Desktop\Revaluacion_24815\Revaluacion_24815\Revaluacion_24815\obj\Debug\Revaluacion_24815.exe
+C:\Users\win409\Desktop\Revaluacion_24815\Revaluacion_24815\Revaluacion_24815\obj\Debug\Revaluacion_24815.xml
+C:\Users\win409\Desktop\Revaluacion_24815\Revaluacion_24815\Revaluacion_24815\obj\Debug\Revaluacion_24815.pdb
